@@ -1,5 +1,8 @@
+torch
 tensorflow
+gensim
 numpy
+pandas
 scikit-learn
 matplotlib
 tqdm
